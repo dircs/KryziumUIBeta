@@ -1507,7 +1507,7 @@ function KryziumLib:MakeWindow(SETTINGS)-- KryziumLib:MakeWindow({Image,Name...}
 						Toggle:WaitForChild('TextLabel').Text=SETTINGS1.Title
 						Toggle:WaitForChild'ToggleInteractButton'.MouseButton1Click:connect(function()
 							Piza=not Piza
-							if Piza then
+							if not Piza then
 								local Off=Model[5]:Create(Toggle.Frame.Off,TWI,off)
 								Off:Play()
 								AudioSFX.ToggleSound:Play();

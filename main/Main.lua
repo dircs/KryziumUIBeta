@@ -782,9 +782,6 @@ local PropertyInstances={
 	aaaa={--Named tabName
 		Parent=Contexts['Frame'],
 		BackgroundTransparency=1,
-		Image=Icons['Tag'].Url,
-		ImageRectSize=Icons['Tag'].ImageRectSize,
-		ImageRectOffset=Icons['Tag'].ImageRectOffset,
 		Position=UDim2.new(0.087, 0,0.103, 0),
 		Size=UDim2.new(0.25, 0,0.759, 0)
 	};

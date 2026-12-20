@@ -678,7 +678,6 @@ local PropertyInstances={
 	infoLabel={
 		Parent=Contexts['info'],
 		BackgroundTransparency=1,
-		BorderSizePixel=0,
 		Font=Enum.Font.SourceSans,
 		TextScaled=true,
 		Text='You must input a key',
@@ -1840,7 +1839,6 @@ spawn(function()
 end)
 
 return KryziumLib
-
 
 
 

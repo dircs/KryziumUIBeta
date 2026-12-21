@@ -1492,26 +1492,19 @@ function KryziumLib:MakeWindow(SETTINGS)-- KryziumLib:MakeWindow({Image,Name...}
 							Position=UDim2.new(0.011, 0,0.047, 0),
 							BackgroundColor3=Color3.fromRGB(85, 85, 85)
 						};
-						if Piza==false then
-							local Off=Model[5]:Create(Toggle.Frame.Off,TWI,off)
-							Off:Play()
-							AudioSFX.ToggleSound:Play();
-							SETTINGS1.Callback(Piza)
-						elseif Piza==true then
-							local On=Model[5]:Create(Toggle.Frame.Off,TWI,on)
-							On:Play()
-							AudioSFX.ToggleSound:Play()
-							SETTINGS1.Callback(Piza)
-						end
+						local Off=Model[5]:Create(Toggle.Frame.Off,TWI,off)
+						Off:Play()
+						AudioSFX.ToggleSound:Play();
+						SETTINGS1.Callback(Piza)
 						Toggle:WaitForChild('TextLabel').Text=SETTINGS1.Title
 						Toggle:WaitForChild'ToggleInteractButton'.MouseButton1Click:connect(function()
 							Piza=not Piza
-							if Piza==false then
+							if Piza==true then
 								local Off=Model[5]:Create(Toggle.Frame.Off,TWI,off)
 								Off:Play()
 								AudioSFX.ToggleSound:Play();
 								SETTINGS1.Callback(Piza)
-							elseif Piza==true then
+							elseif Piza==false then
 								local On=Model[5]:Create(Toggle.Frame.Off,TWI,on)
 								On:Play()
 								AudioSFX.ToggleSound:Play()
